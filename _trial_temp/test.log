@@ -1,0 +1,2 @@
+2026-04-23 21:51:22+0300 [-] Log opened.
+2026-04-23 21:51:22+0300 [-] C:\Users\user\AppData\Local\Programs\Python\Python314\Lib\unittest\case.py:606: builtins.RuntimeWarning: TestResult has no addDuration method
